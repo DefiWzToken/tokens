@@ -10,6 +10,12 @@ According to the DAO, the donation amount for a logo update has been updated to 
 ### How to submit 
 https://tphelp.gitbook.io/en/wallet-operation/how-to-submit-a-token-logo
 
+### Performance & asset guidelines (important)
+- **Logo file name**: use `logo.png` (lowercase).
+- **Recommended logo size**: `256x256` (square). Large dimensions slow down loading and UI rendering.
+- **Recommended logo file size**: keep it as small as possible (aim **< 100 KiB**). Avoid multi-megabyte PNGs.
+- **Info file**: keep `info.json` valid JSON with the required fields; avoid extra/unexpected files in token folders.
+
 
 
 ## TokenPocket代币图标更新指南
@@ -17,6 +23,12 @@ https://tphelp.gitbook.io/en/wallet-operation/how-to-submit-a-token-logo
 ### 简介
 本仓库为TokenPocket根据社区需求进行代币更新，只要PR被合并，代币及其图标就会在TokenPocket里更新。
 请根据以下指引进行提交。
+
+### 性能与资源规范（重要）
+- **Logo 文件名**：请使用 `logo.png`（全小写）。
+- **Logo 推荐尺寸**：`256x256`（正方形）。过大的尺寸会显著拖慢加载与渲染。
+- **Logo 推荐体积**：尽量小（建议 **< 100 KiB**），避免数 MB 的 PNG。
+- **Info 文件**：`info.json` 必须是合法 JSON 且字段完整；代币目录中避免放置多余/非预期文件。
 
 ### 图标更新捐赠
 根据社区DAO投票，当前图标更新的捐赠额度已改为 30,000 TPT. [点击前往查看详情](https://snapshot.org/#/tptdao.eth/proposal/0x781abc1ade2ebd082aec4f57b7199d472a2b2850b3df46c8ec37e3b6a1a243c2)
